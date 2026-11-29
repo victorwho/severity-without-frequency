@@ -1,0 +1,15 @@
+de-duplicated join: 1175 sites, link KSI=400, junction KSI=356, link all=3163, junction all=3487
+
+=== original (refetched) (n=1175) per-SD, class-controlled ===
+  l_ksi  NB2     RR  1.31 [1.07, 1.61]  p=0.0102  wild-boot p=0.0781
+  j_ksi  NB2     RR  1.05 [0.91, 1.21]  p=0.5047  wild-boot p=0.5547
+  l_all  NB2     RR  0.97 [0.75, 1.24]  p=0.8008  wild-boot p=0.8125
+  j_all  NB2     RR  0.99 [0.86, 1.13]  p=0.8819  wild-boot p=0.8750
+  interaction (junction vs link) ratio of RRs 0.82 [0.65, 1.04] p=0.1099 (NB2)
+
+=== b46v1 (n=1175) per-SD, class-controlled ===
+  l_ksi  NB2     RR  1.29 [1.08, 1.54]  p=0.0044  wild-boot p=0.1172
+  j_ksi  NB2     RR  1.06 [0.91, 1.24]  p=0.4587  wild-boot p=0.5625
+  l_all  NB2     RR  0.94 [0.72, 1.23]  p=0.6593  wild-boot p=0.7422
+  j_all  NB2     RR  1.02 [0.89, 1.16]  p=0.8021  wild-boot p=0.8906
+  interaction (junction vs link) ratio of RRs 0.84 [0.66, 1.05] p=0.1317 (NB2)

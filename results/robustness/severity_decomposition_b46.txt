@@ -1,0 +1,28 @@
+
+=== original (refetched): n=2033, crashes=10398, KSI=1169, non-KSI=9229 ===
+  Poisson all_crashes per-SD marginal RR  1.06 [0.96, 1.16]  p=0.2340  wild-boot p=0.4126
+  NB2     ksi         per-SD marginal RR  1.17 [1.08, 1.27]  p=0.0002  wild-boot p=0.0305
+  NB2     nonksi      per-SD marginal RR  0.97 [0.87, 1.08]  p=0.5483  wild-boot p=0.5071
+  BINOM   KSI|crash   per-SD marginal OR  1.12 [1.08, 1.16]  p=0.0000  wild-boot p=0.0022  (sites with >=1 crash: 1246)
+  NB2     all_crashes per-SD +class   RR  0.97 [0.88, 1.06]  p=0.4417  wild-boot p=0.5596
+  NB2     ksi         per-SD +class   RR  1.12 [1.00, 1.26]  p=0.0570  wild-boot p=0.1831
+  NB2     nonksi      per-SD +class   RR  1.02 [0.92, 1.13]  p=0.6992  wild-boot p=0.7593
+  BINOM   KSI|crash   per-SD +class   OR  1.11 [1.07, 1.16]  p=0.0000  wild-boot p=0.0129  (sites with >=1 crash: 1246)
+  BINOM   KSI|crash   top 11.2% (>= 79.9) marginal OR  1.33 [1.21, 1.47]  p=0.0000  wild-boot p=0.0059
+  NB2     nonksi      top 11.2% (>= 79.9) marginal RR  1.20 [0.91, 1.59]  p=0.1958  wild-boot p=0.2800
+  BINOM   KSI|crash   top 11.2% (>= 79.9) +class OR  1.26 [1.10, 1.44]  p=0.0008  wild-boot p=0.0413
+  NB2     nonksi      top 11.2% (>= 79.9) +class RR  1.15 [0.82, 1.62]  p=0.4171  wild-boot p=0.4585
+
+=== b46v1: n=2033, crashes=10398, KSI=1169, non-KSI=9229 ===
+  Poisson all_crashes per-SD marginal RR  1.08 [1.01, 1.16]  p=0.0252  wild-boot p=0.1028
+  NB2     ksi         per-SD marginal RR  1.18 [1.12, 1.25]  p=0.0000  wild-boot p=0.0010
+  Poisson nonksi      per-SD marginal RR  1.07 [0.99, 1.14]  p=0.0702  wild-boot p=0.1980
+  BINOM   KSI|crash   per-SD marginal OR  1.10 [1.07, 1.14]  p=0.0000  wild-boot p=0.0037  (sites with >=1 crash: 1246)
+  Poisson all_crashes per-SD +class   RR  1.07 [0.98, 1.17]  p=0.1122  wild-boot p=0.2217
+  NB2     ksi         per-SD +class   RR  1.15 [1.04, 1.27]  p=0.0045  wild-boot p=0.0188
+  NB2     nonksi      per-SD +class   RR  0.98 [0.88, 1.09]  p=0.6969  wild-boot p=0.3225
+  BINOM   KSI|crash   per-SD +class   OR  1.11 [1.06, 1.15]  p=0.0000  wild-boot p=0.0056  (sites with >=1 crash: 1246)
+  BINOM   KSI|crash   top 11.2% (>= 104.6) marginal OR  1.29 [1.16, 1.43]  p=0.0000  wild-boot p=0.0156
+  Poisson nonksi      top 11.2% (>= 104.6) marginal RR  1.33 [1.10, 1.61]  p=0.0037  wild-boot p=0.0188
+  BINOM   KSI|crash   top 11.2% (>= 104.6) +class OR  1.21 [1.03, 1.43]  p=0.0193  wild-boot p=0.1226
+  Poisson nonksi      top 11.2% (>= 104.6) +class RR  1.31 [1.02, 1.69]  p=0.0361  wild-boot p=0.0349

@@ -1,0 +1,70 @@
+panel: 2034 sites, 13 regions, 3.98B passages, 10399 crashes, 1169 KSI
+
+all_crashes  Poisson deviance/df =   5.07  Pearson chi2/df =   8.67  -> over-dispersed, NB required
+ksi          Poisson deviance/df =   0.95  Pearson chi2/df =   1.38  -> ok
+
+=== outcome: all_crashes ==============================================
+  PRIMARY (pre-specified): risk >=65 vs <65   (n=2034)
+     NB2 model SE      RR  1.13 [0.97, 1.31]  p=0.1159   alpha=1.300
+     NB2 cluster SE    RR  1.13 [0.92, 1.39]  p=0.2561
+     Poisson HC1       RR  1.14 [0.99, 1.31]  p=0.0725
+     E-value point 1.51   E-value CI-bound 1.00
+  EXPLORATORY: risk >=80 vs <80   (n=2034)
+     NB2 model SE      RR  1.35 [1.13, 1.62]  p=0.0012   alpha=1.289
+     NB2 cluster SE    RR  1.35 [0.93, 1.97]  p=0.1184
+     Poisson HC1       RR  1.26 [1.06, 1.49]  p=0.0072
+     E-value point 2.04   E-value CI-bound 1.50
+  EXPLORATORY: risk >100 vs <30   (n=614)
+     NB2 model SE      RR  1.55 [ nan,  nan]  p=nan   alpha=0.000
+     NB2 cluster SE    RR  1.55 [0.96, 2.48]  p=0.0711
+     Poisson HC1       RR  1.55 [1.16, 2.06]  p=0.0032
+     E-value point 2.46   E-value CI-bound 1.00
+
+=== outcome: ksi ==============================================
+  PRIMARY (pre-specified): risk >=65 vs <65   (n=2034)
+     NB2 model SE      RR  1.39 [1.15, 1.68]  p=0.0007   alpha=0.657
+     NB2 cluster SE    RR  1.39 [1.19, 1.62]  p=0.0000
+     Poisson HC1       RR  1.32 [1.10, 1.59]  p=0.0031
+     E-value point 2.12   E-value CI-bound 1.56
+  EXPLORATORY: risk >=80 vs <80   (n=2034)
+     NB2 model SE      RR  1.62 [1.30, 2.00]  p=0.0000   alpha=0.637
+     NB2 cluster SE    RR  1.62 [1.17, 2.23]  p=0.0035
+     Poisson HC1       RR  1.51 [1.22, 1.85]  p=0.0001
+     E-value point 2.61   E-value CI-bound 1.93
+  EXPLORATORY: risk >100 vs <30   (n=614)
+     NB2 model SE      RR  2.19 [1.58, 3.04]  p=0.0000   alpha=0.441
+     NB2 cluster SE    RR  2.19 [1.30, 3.69]  p=0.0033
+     Poisson HC1       RR  2.09 [1.52, 2.87]  p=0.0000
+     E-value point 3.80   E-value CI-bound 2.53
+
+=== leave-one-region-out (KSI) ======================================
+  risk>=65 vs <65
+     drop (none)               RR  1.39 [1.15, 1.68] p=0.001  (KSI 1169)
+     drop baden-wuerttemberg   RR  1.44 [1.17, 1.78] p=0.001  (KSI 952)
+     drop basel                RR  1.39 [1.14, 1.69] p=0.001  (KSI 1073)
+     drop belgium              RR  1.36 [1.12, 1.66] p=0.002  (KSI 1103)
+     drop belgium-new          RR  1.34 [1.10, 1.65] p=0.004  (KSI 1037)
+     drop berlin               RR  1.34 [1.10, 1.64] p=0.004  (KSI 1057)
+     drop berlin-bzm           RR  1.37 [1.10, 1.70] p=0.004  (KSI 884)
+     drop bordeaux             RR  1.44 [1.19, 1.75] p=0.000  (KSI 1146)
+     drop madrid               RR  1.40 [1.15, 1.70] p=0.001  (KSI 1143)
+     drop nantes               RR  1.39 [1.15, 1.68] p=0.001  (KSI 1166)
+     drop paris                RR  1.39 [1.14, 1.69] p=0.001  (KSI 1138)
+     drop telraam-fr           RR  1.39 [1.15, 1.68] p=0.001  (KSI 1167)
+     drop toulouse             RR  1.38 [1.14, 1.67] p=0.001  (KSI 1150)
+     drop zurich               RR  1.44 [1.18, 1.74] p=0.000  (KSI 1012)
+  risk>100 vs <30
+     drop (none)               RR  2.19 [1.58, 3.04] p=0.000  (KSI 395)
+     drop baden-wuerttemberg   RR  2.76 [1.97, 3.85] p=0.000  (KSI 337)
+     drop basel                RR  2.19 [1.58, 3.04] p=0.000  (KSI 374)
+     drop belgium              RR  2.16 [1.54, 3.03] p=0.000  (KSI 374)
+     drop belgium-new          RR  1.97 [1.38, 2.84] p=0.000  (KSI 331)
+     drop berlin               RR  2.13 [1.50, 3.04] p=0.000  (KSI 340)
+     drop berlin-bzm           RR  1.74 [1.18, 2.56] p=0.005  (KSI 300)
+     drop bordeaux             RR  2.29 [1.65, 3.18] p=0.000  (KSI 391)
+     drop madrid               RR  2.20 [1.58, 3.07] p=0.000  (KSI 390)
+     drop nantes               RR  2.18 [1.57, 3.03] p=0.000  (KSI 394)
+     drop paris                RR  2.17 [1.54, 3.04] p=0.000  (KSI 383)
+     drop telraam-fr           RR  2.20 [1.58, 3.06] p=0.000  (KSI 393)
+     drop toulouse             RR  2.14 [1.53, 3.00] p=0.000  (KSI 390)
+     drop zurich               RR  2.38 [1.68, 3.36] p=0.000  (KSI 343)

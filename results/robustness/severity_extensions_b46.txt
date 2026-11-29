@@ -1,0 +1,31 @@
+
+
+######## EXTENSIONS ########
+
+=== original (refetched): conditional severity (Binomial KSI | crash) at the paper's matched cuts ===
+  >= 65-equiv (@  65.0) marginal OR  1.25 [1.11, 1.42]  p=0.0003  wild-boot p=0.0171
+  >= 65-equiv (@  65.0) +class   OR  1.18 [1.03, 1.35]  p=0.0162  wild-boot p=0.0713
+  >= 80-equiv (@  80.0) marginal OR  1.33 [1.21, 1.47]  p=0.0000  wild-boot p=0.0059
+  >= 80-equiv (@  80.0) +class   OR  1.26 [1.10, 1.44]  p=0.0008  wild-boot p=0.0413
+  >=100-equiv (@ 100.0) marginal OR  1.29 [1.15, 1.45]  p=0.0000  wild-boot p=0.0312
+  >=100-equiv (@ 100.0) +class   OR  1.19 [1.02, 1.39]  p=0.0272  wild-boot p=0.1443
+=== original (refetched): per-SD, wild score bootstrap clustered by COUNTRY (5 clusters) ===
+  marginal KSI per passage p=0.1875   KSI|crash p=0.0625
+  +class   KSI per passage p=0.4375   KSI|crash p=0.1250
+=== original (refetched): exposure elasticity (coef on log passages) KSI 0.522 [0.414, 0.631]
+    all crashes (Poisson) elasticity 0.569 [0.463, 0.674]
+    KSI per-SD with FIXED offset: RR 1.19 [1.08, 1.30] p=0.0002
+
+=== b46v1: conditional severity (Binomial KSI | crash) at the paper's matched cuts ===
+  >= 65-equiv (@  79.5) marginal OR  1.35 [1.17, 1.57]  p=0.0000  wild-boot p=0.0107
+  >= 65-equiv (@  79.5) +class   OR  1.36 [1.11, 1.66]  p=0.0033  wild-boot p=0.0554
+  >= 80-equiv (@ 104.6) marginal OR  1.29 [1.16, 1.43]  p=0.0000  wild-boot p=0.0156
+  >= 80-equiv (@ 104.6) +class   OR  1.21 [1.03, 1.43]  p=0.0193  wild-boot p=0.1226
+  >=100-equiv (@ 129.5) marginal OR  1.29 [1.04, 1.61]  p=0.0195  wild-boot p=0.0410
+  >=100-equiv (@ 129.5) +class   OR  1.20 [0.91, 1.59]  p=0.1865  wild-boot p=0.3345
+=== b46v1: per-SD, wild score bootstrap clustered by COUNTRY (5 clusters) ===
+  marginal KSI per passage p=0.0625   KSI|crash p=0.1250
+  +class   KSI per passage p=0.1875   KSI|crash p=0.0625
+=== b46v1: exposure elasticity (coef on log passages) KSI 0.516 [0.398, 0.634]
+    all crashes (Poisson) elasticity 0.567 [0.456, 0.679]
+    KSI per-SD with FIXED offset: RR 1.19 [1.12, 1.26] p=0.0000

@@ -1,0 +1,29 @@
+
+== original (refetched): highway tag levels: 9 (busway, platform, primary, residential, secondary, service, tertiary, trunk, unclassified)
+  KSI share deviance: tag 1162.4  score 1166.9  both 1149.5
+  LR score|tag p=0.000339  LR tag|score p=0.0263
+  KSI share OR per SD | tag: 1.13 [1.10, 1.17] p*=0.0022
+  KSI/passage AIC: tag 3036.2 score 3028.8 both 3028.3; RR per SD | tag 1.16, p*=0.0959
+
+== b46v1: highway tag levels: 9 (busway, platform, primary, residential, secondary, service, tertiary, trunk, unclassified)
+  KSI share deviance: tag 1162.4  score 1168.0  both 1152.9
+  LR score|tag p=0.00204  LR tag|score p=0.0565
+  KSI share OR per SD | tag: 1.11 [1.05, 1.16] p*=0.0049
+  KSI/passage AIC: tag 3036.2 score 3023.2 both 3025.9; RR per SD | tag 1.18, p*=0.0095
+
+regional counts
+                     sites  crashes  ksi
+city                                   
+baden-wuerttemberg    166     1669  217
+basel                  29      273   96
+belgium               429     1125   66
+belgium-new           686     1924  132
+berlin                 33      802  112
+berlin-bzm            180     2314  285
+bordeaux               82       54   23
+madrid                136      705   26
+nantes                 17        7    3
+paris                  63      621   31
+telraam-fr            107       20    2
+toulouse               80       58   19
+zurich                 25      826  157

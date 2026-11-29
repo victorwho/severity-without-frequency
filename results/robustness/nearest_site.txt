@@ -1,0 +1,25 @@
+baden-wuerttemberg     sites  166  disc-recount matches panel 100%  crashes 1669 -> 1516  KSI 217 -> 198
+berlin+berlin-bzm      sites  213  disc-recount matches panel 100%  crashes 3116 -> 2557  KSI 397 -> 324
+bordeaux               sites   82  disc-recount matches panel 100%  crashes 54 -> 21  KSI 23 -> 8
+nantes                 sites   17  disc-recount matches panel 100%  crashes 7 -> 4  KSI 3 -> 2
+paris                  sites   63  disc-recount matches panel 100%  crashes 621 -> 426  KSI 31 -> 21
+toulouse               sites   80  disc-recount matches panel 100%  crashes 58 -> 49  KSI 19 -> 17
+telraam-fr             sites  107  disc-recount matches panel 100%  crashes 20 -> 20  KSI 2 -> 2
+madrid                 sites  136  disc-recount matches panel 90%  crashes 705 -> 476  KSI 26 -> 19
+panel totals: crashes 10399 -> 9218, KSI 1169 -> 1042
+
+=== original (refetched), nearest-site attribution (n=2033, crashes=9217, KSI=1042) ===
+  NB2     ksi     per-SD marginal RR  1.15 [1.06, 1.25]  p=0.0010  wild-boot p=0.0449
+  Poisson nonksi  per-SD marginal RR  1.03 [0.95, 1.11]  p=0.4830  wild-boot p=0.5742
+  BINOM   KSI|crash per-SD marginal OR  1.11 [1.07, 1.15]  p=0.0000  wild-boot p=0.0061  (sites with >=1 crash: 1203)
+  NB2     ksi     per-SD +class   RR  1.12 [1.00, 1.24]  p=0.0461  wild-boot p=0.1768
+  Poisson nonksi  per-SD +class   RR  1.01 [0.93, 1.10]  p=0.8555  wild-boot p=0.8550
+  BINOM   KSI|crash per-SD +class   OR  1.11 [1.06, 1.17]  p=0.0000  wild-boot p=0.0200  (sites with >=1 crash: 1203)
+
+=== b46v1, nearest-site attribution (n=2033, crashes=9217, KSI=1042) ===
+  NB2     ksi     per-SD marginal RR  1.16 [1.10, 1.23]  p=0.0000  wild-boot p=0.0034
+  NB2     nonksi  per-SD marginal RR  0.99 [0.88, 1.12]  p=0.8951  wild-boot p=0.1760
+  BINOM   KSI|crash per-SD marginal OR  1.10 [1.07, 1.13]  p=0.0000  wild-boot p=0.0063  (sites with >=1 crash: 1203)
+  NB2     ksi     per-SD +class   RR  1.15 [1.06, 1.25]  p=0.0007  wild-boot p=0.0510
+  Poisson nonksi  per-SD +class   RR  1.06 [1.01, 1.12]  p=0.0202  wild-boot p=0.1445
+  BINOM   KSI|crash per-SD +class   OR  1.11 [1.06, 1.16]  p=0.0000  wild-boot p=0.0149  (sites with >=1 crash: 1203)

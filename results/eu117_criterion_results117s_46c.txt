@@ -1,0 +1,35 @@
+panel sites with coordinates: 1,186; inside an indexed city: 646 (54%)
+regions represented: ['baden-wuerttemberg', 'belgium', 'berlin', 'berlin-bzm', 'bordeaux', 'madrid', 'nantes', 'paris', 'toulouse']
+
+12 indexed cities have outcome data (the 26-city version had 3)
+
+   city              index  tier  sites    passages   KSI   KSI/10M
+   Paris              95.1     1     62        160M    31      1.93
+   Antwerp            92.7     1     26         52M    11      2.12
+   Brussels           92.7     1     31         52M     6      1.16
+   Ghent              83.7     1     13         64M    10      1.57
+   Toulouse           82.1     1     77        106M    19      1.79
+   Nantes             80.9     1     15         22M     3      1.35
+   Berlin             72.3     1    189        816M   381      4.67
+   Madrid             64.5     2    134         77M    26      3.39
+   Bordeaux           58.4     2     28         42M    17      4.01
+   Zurich             54.9     2     25        212M   157      7.40
+   Stuttgart          54.8     2     18         57M    13      2.27
+   Basel              54.8     2     30        170M    96      5.66
+
+   Spearman(index, KSI per passage) = -0.712  (n=12)
+   negative is the hypothesised direction: higher index = safer
+   KSI rate ratio per +10 index points: 0.74 [0.67, 0.82]  p=0.000  (alpha=0.04)
+   with COUNTRY fixed effects:            1.00 [0.86, 1.16]  p=0.968   (5 countries, 12 cities)
+
+   within-country ordering (the part a country effect cannot explain):
+     BE: INCONSISTENT Antwerp 93/2.12, Brussels 93/1.16, Ghent 84/1.57
+     CH: INCONSISTENT Zurich 55/7.40, Basel 55/5.66
+     DE: INCONSISTENT Berlin 72/4.67, Stuttgart 55/2.27
+     FR: INCONSISTENT Paris 95/1.93, Toulouse 82/1.79, Nantes 81/1.35, Bordeaux 58/4.01
+
+   ALL crashes per +10 index points:      0.99 [0.90, 1.08]  p=0.803
+
+   by tier:
+     Tier 1: 7 cities, 3.63 KSI per 10M (Paris, Antwerp, Brussels, Ghent, Toulouse, Nantes, Berlin)
+     Tier 2: 5 cities, 5.53 KSI per 10M (Madrid, Bordeaux, Zurich, Stuttgart, Basel)

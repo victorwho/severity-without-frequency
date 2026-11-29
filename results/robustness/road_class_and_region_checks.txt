@@ -1,0 +1,53 @@
+
+===== original (refetched) =====
+  KSI share  region FE only     deviance   1185.4  AIC   2269.8
+  KSI share  + road class       deviance   1177.4  AIC   2265.9
+  KSI share  + score            deviance   1166.9  AIC   2253.4
+  KSI share  + score + class    deviance   1166.9  AIC   2257.3
+  LR score added to class: chi2 10.55 (1 df) p=0.0012; LR class added to score: chi2 0.07 (2 df) p=0.97
+  KSI/passage region FE + exposure logLik   -1507.1  AIC   3044.3
+  KSI/passage + road class         logLik   -1499.1  AIC   3032.3
+  KSI/passage + score              logLik   -1498.4  AIC   3028.8
+  KSI/passage + score + class      logLik   -1496.0  AIC   3028.1
+  LR score added to class: chi2 6.20 p=0.013; LR class added to score: chi2 4.75 p=0.093
+  KSI share +class + log crashes   OR 1.12 [1.07, 1.17]  coef log crashes=-0.110
+  KSI share +class + log passages  OR 1.11 [1.07, 1.15]  coef log crashes=-0.039
+  KSI share +class + both          OR 1.12 [1.07, 1.17]  coef log crashes=-0.108
+  per-region KSI-share OR per SD: baden-wuerttemberg 1.21, basel 1.05, belgium 1.18, belgium-new 1.07, berlin 1.13, berlin-bzm 1.13, bordeaux 0.90, madrid 1.06, nantes 0.24, paris 1.12, telraam-fr 0.51, toulouse 1.51, zurich 1.05
+  LORO KSI share +class: OR range 1.10-1.13, max p* 0.036
+    -baden-wuerttemberg: 1.10 p*=0.036; -basel: 1.12 p*=0.013; -belgium: 1.12 p*=0.025; -belgium-new: 1.12 p*=0.027; -berlin: 1.11 p*=0.023; -berlin-bzm: 1.10 p*=0.023; -bordeaux: 1.11 p*=0.017; -madrid: 1.11 p*=0.026; -nantes: 1.11 p*=0.012; -paris: 1.12 p*=0.009; -telraam-fr: 1.11 p*=0.017; -toulouse: 1.12 p*=0.009; -zurich: 1.13 p*=0.023
+
+===== b46v1 =====
+  KSI share  region FE only     deviance   1185.4  AIC   2269.8
+  KSI share  + road class       deviance   1177.4  AIC   2265.9
+  KSI share  + score            deviance   1168.0  AIC   2254.5
+  KSI share  + score + class    deviance   1167.9  AIC   2258.4
+  LR score added to class: chi2 9.48 (1 df) p=0.0021; LR class added to score: chi2 0.08 (2 df) p=0.96
+  KSI/passage region FE + exposure logLik   -1507.1  AIC   3044.3
+  KSI/passage + road class         logLik   -1499.1  AIC   3032.3
+  KSI/passage + score              logLik   -1495.6  AIC   3023.2
+  KSI/passage + score + class      logLik   -1494.6  AIC   3025.1
+  LR score added to class: chi2 9.16 p=0.0025; LR class added to score: chi2 2.06 p=0.36
+  KSI share +class + log crashes   OR 1.12 [1.07, 1.17]  coef log crashes=-0.118
+  KSI share +class + log passages  OR 1.10 [1.06, 1.15]  coef log crashes=-0.041
+  KSI share +class + both          OR 1.12 [1.07, 1.17]  coef log crashes=-0.117
+  per-region KSI-share OR per SD: baden-wuerttemberg 1.19, basel 1.08, belgium 1.16, belgium-new 1.07, berlin 1.08, berlin-bzm 1.12, bordeaux 0.95, madrid 0.94, nantes 1.15, paris 1.23, telraam-fr 0.10, toulouse 1.62, zurich 1.05
+  LORO KSI share +class: OR range 1.09-1.12, max p* 0.029
+    -baden-wuerttemberg: 1.10 p*=0.029; -basel: 1.11 p*=0.011; -belgium: 1.11 p*=0.007; -belgium-new: 1.10 p*=0.011; -berlin: 1.12 p*=0.009; -berlin-bzm: 1.09 p*=0.006; -bordeaux: 1.10 p*=0.010; -madrid: 1.10 p*=0.010; -nantes: 1.11 p*=0.004; -paris: 1.11 p*=0.006; -telraam-fr: 1.10 p*=0.007; -toulouse: 1.11 p*=0.001; -zurich: 1.11 p*=0.011
+
+===== location subset =====
+                    j_all  l_all  j_ksi  l_ksi
+city                                          
+baden-wuerttemberg    789    880     93    124
+belgium               559    566     31     35
+berlin                424    378     61     51
+berlin-bzm           1179   1135    131    154
+bordeaux               43     11     15      8
+madrid                  0      0      0      0
+nantes                  2      5      2      1
+paris                 475    146     20     11
+toulouse               16     42      3     16
+  original (refetched)   mid-block KSI share +class OR  1.31 [1.16, 1.48]  p=0.0000  wild-boot p=0.1328  (n=596, regions=8)
+  original (refetched)   junction  KSI share +class OR  0.99 [0.89, 1.10]  p=0.8316  wild-boot p=0.7812  (n=556, regions=8)
+  b46v1                  mid-block KSI share +class OR  1.31 [1.19, 1.44]  p=0.0000  wild-boot p=0.1719  (n=596, regions=8)
+  b46v1                  junction  KSI share +class OR  0.95 [0.84, 1.08]  p=0.4670  wild-boot p=0.7344  (n=556, regions=8)

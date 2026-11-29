@@ -1,0 +1,8 @@
+G1 >=65 ksi         marginal NB2     RR  1.36 [1.16, 1.60]  p=0.0002  wild-boot p=0.0374
+G1 >=65 nonksi      marginal NB2     RR  1.11 [0.92, 1.33]  p=0.2792  wild-boot p=0.3425
+G1 >=65 all_crashes marginal NB2     RR  1.12 [0.91, 1.38]  p=0.2901  wild-boot p=0.4387
+G1 >=65 KSI|crash    marginal BINOM   OR  1.25 [1.11, 1.42]  p=0.0003  wild-boot p=0.0171
+G1 >=65 ksi         +class   NB2     RR  1.17 [0.91, 1.49]  p=0.2188  wild-boot p=0.3184
+G1 >=65 nonksi      +class   NB2     RR  1.04 [0.79, 1.35]  p=0.7932  wild-boot p=0.7898
+G1 >=65 all_crashes +class   NB2     RR  1.13 [0.83, 1.53]  p=0.4312  wild-boot p=0.5793
+G1 >=65 KSI|crash    +class   BINOM   OR  1.18 [1.03, 1.35]  p=0.0162  wild-boot p=0.0713

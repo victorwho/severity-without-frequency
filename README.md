@@ -15,6 +15,28 @@ Using a five-country, 13-region counter-exposure panel of 2,034 sites recording 
 
 A validated risk score therefore predicts *how bad* a crash is likely to be if one occurs, not *how likely* a crash is to occur at all — a distinction the surrounding literature rarely tests for, and one with direct implications for how such a score should be described to the people routing on it.
 
+## Changes in v1.0.1
+
+- **Removed proprietary factor magnitudes.** v1.0.0's `results/rescore_factor_audit_b46.txt` printed each factor's point value (a `pts` column) and a per-point calibration block, and `methods/rescore_factor_audit_b46.py` produced them. Both are removed. The audit now reports only site counts, rate ratios, intervals, p-values and FDR flags, as the paper always did.
+- **Added outputs that were cited but not committed:**
+  - `results/paper_analysis.txt`: Table 2, the overdispersion diagnostic and the leave-one-region-out ranges.
+  - `results/eu117_criterion_results117s_46c.txt`: the city-level criterion, re-run on the archived index snapshot `results117s_46c`. It reproduces the paper's rate ratios (0.74 per 10 points; 1.00 with country fixed effects). Spearman's ρ is −0.71 against the paper's −0.72, because the exact index file used for v1.0.0 was not archived.
+- **Added robustness analyses** (`methods/robustness/`, outputs in `results/robustness/`). Run each from `methods/robustness/` with the panel CSV paths as arguments.
+  - Severe and non-severe crashes are modelled separately, and the KSI share of crashes with a binomial model.
+  - An exact wild-cluster score bootstrap is used over the 13 regions.
+  - Road-class and full highway-tag baselines, plus leave-one-region-out and per-region estimates.
+  - The mid-block/junction split is redone with a de-duplicated join. `rescore_class_control.py` joins on city + passages, which is not unique and duplicated sites (1,186 sites became 1,320 rows).
+  - A sensitivity check reassigns every crash to its nearest site instead of overlapping 150 m discs.
+
+  These analyses qualify some v1.0.0 statements:
+  - The KSI share of crashes rises with the score within road class (OR ≈ 1.11 per SD).
+  - Non-KSI crashes per passage show no per-SD gradient.
+  - At the very top of the b46v1 scale, crashes of all severities are more frequent.
+  - The mid-block concentration is not confirmed under few-cluster inference.
+  - b46v1 is not an independent replication, because its recalibration used audits of these sites.
+
+  A revised manuscript is in preparation.
+
 ## Repository contents
 
 | Path | Contents |
